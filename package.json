@@ -1,0 +1,39 @@
+{
+  "name": "shadow-ats-piercer",
+  "version": "1.0.0",
+  "description": "Zero-dependency Shadow-DOM traversal, React 18/19 Fiber _valueTracker state bypass, and 5-Point ATS Employment Anchor detector for Workday, Greenhouse, Lever, Ashby, and iCIMS.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "shadow-ats-piercer": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/piercer.test.mjs",
+    "benchmark": "node ./bin/cli.mjs --benchmark"
+  },
+  "keywords": [
+    "shadow-dom",
+    "react-18",
+    "value-tracker",
+    "browser-automation",
+    "ats",
+    "workday",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "playwright",
+    "chrome-extension",
+    "ai-agents",
+    "careerwin"
+  ],
+  "author": "Richard Ewing <https://careerwin.ai>",
+  "license": "MIT",
+  "homepage": "https://careerwin.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Richard-Ewing/shadow-ats-piercer.git"
+  }
+}
