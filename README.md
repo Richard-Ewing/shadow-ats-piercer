@@ -26,17 +26,19 @@ If you build AI browser agents, Playwright scripts, or Chrome extensions targeti
 ## Try the Benchmark in 10 Seconds (Zero Signup)
 
 ```bash
-npx shadow-ats-piercer --benchmark
+# Run directly from GitHub (Node 20+, zero install)
+npx --yes github:Richard-Ewing/shadow-ats-piercer --benchmark
+
+# Or clone and run locally
+git clone https://github.com/Richard-Ewing/shadow-ats-piercer.git
+cd shadow-ats-piercer
+node ./bin/cli.mjs --benchmark
 ```
 
-Or install in your browser-agent / Chrome extension project:
-
-```bash
-npm install shadow-ats-piercer
-```
+Or import directly into your browser-agent or Chrome extension project:
 
 ```js
-import { querySelectorAllDeep, setReactNativeValue, verifyEmploymentAnchor } from 'shadow-ats-piercer';
+import { querySelectorAllDeep, setReactNativeValue, verifyEmploymentAnchor } from './src/index.mjs';
 
 // 1. Traverse 4-level nested ShadowRoots cleanly
 const inputs = querySelectorAllDeep(document, 'input, textarea, select');
@@ -61,7 +63,9 @@ console.log(gate.qualified, gate.reason);
 | SmartRecruiters | Up to 3 | Yes | Yes |
 | iCIMS / Taleo / BambooHR | 1 to 2 + embedded iframes | Yes | Yes |
 
-## Agent-Readable Spec & Origin
+## Scope, Limitations & Origin
 
+- **Benchmark qualification:** `node ./bin/cli.mjs --benchmark` and `npm test` run against simulated nested Shadow DOM and React `_valueTracker` fixtures in Node (`test/piercer.test.mjs`). Live browser testing runs inside the published [CareerWin Chrome Extension](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa).
+- **Limitations:** Cannot pierce cross-origin `<iframe>` documents without Chrome extension `all_frames` permissions or browser-level CDP access, and closed `ShadowRoot` trees require running inside a browser extension content script or CDP hook.
 - AI coding agents can read [`llms.txt`](./llms.txt) for exact API signatures.
 - Extracted from the production Chrome Extension (`v5.3.4`) powering [CareerWin.ai](https://careerwin.ai). MIT licensed. See [CONTRIBUTING.md](./CONTRIBUTING.md) and [SECURITY.md](./SECURITY.md).
