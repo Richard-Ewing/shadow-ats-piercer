@@ -3,6 +3,7 @@
 **Fix React 18/19 controlled inputs and nested Shadow DOMs silently wiping values typed by Playwright, Browser-Use, Claude Computer Use, and Chrome Extensions (0 dependencies, <1ms).**
 
 [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_Extension-10b981?style=for-the-badge)](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-0f172a.svg)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-2563eb.svg)](./package.json)

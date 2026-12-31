@@ -29,11 +29,21 @@
     "ai-agents",
     "careerwin"
   ],
-  "author": "Richard Ewing <https://careerwin.ai>",
+  "author": "Richard Ewing <richard@exogram.ai>",
   "license": "MIT",
   "homepage": "https://careerwin.ai",
   "repository": {
     "type": "git",
     "url": "https://github.com/Richard-Ewing/shadow-ats-piercer.git"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
