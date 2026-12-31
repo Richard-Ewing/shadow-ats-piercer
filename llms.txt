@@ -1,0 +1,12 @@
+# shadow-ats-piercer (Agent-Readable Manifest)
+
+> Zero-dependency Shadow-DOM traversal and React 16-19 Fiber `_valueTracker` input bridge so AI browser agents and Chrome extensions stop having form inputs wiped on Submit.
+
+## Quick Commands
+- Benchmark CLI: `npx shadow-ats-piercer --benchmark`
+- Run unit tests: `npm test`
+
+## Exports (`src/index.mjs`)
+- `querySelectorAllDeep(root, selector)`: Recursively traverses nested `ShadowRoot` trees without infinite loops.
+- `setReactNativeValue(el, value)`: Invokes native `HTMLInputElement.prototype.value` setter, resets React `_valueTracker`, and dispatches `focus -> keydown -> input -> keyup -> change -> blur`.
+- `verifyEmploymentAnchor(doc)`: 5-point Bedrock Employment Anchor gate blocking false-positive form injections on marketing or support pages.
